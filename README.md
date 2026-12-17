@@ -12,7 +12,7 @@ It randomly selects **one repository per day** and makes **3–5 spaced commits*
 - 🔁 Makes **3–5 commits per run**
 - ⏱️ Random delay between commits (natural timing)
 - 🔐 Uses **GitHub Personal Access Token (PAT)**
-- 🌱 Commits count toward **GitHub contribution graph**
+- 🌿 Commits stay on a separate `auto-commit` branch
 - ▶️ Supports **manual trigger** (`workflow_dispatch`)
 
 ---
@@ -39,10 +39,11 @@ auto-commit-ml/
 3. One repository is chosen **randomly**.
 4. The bot:
    - clones the repo
-   - creates dummy files
+   - switches to the `auto-commit` branch
+   - creates dummy files in the `auto commit/` folder
    - commits changes 3–5 times
-   - pushes them back
-5. Commits appear on your **GitHub contribution graph**.
+   - pushes the `auto-commit` branch
+5. The default branch is not changed, so these commits do **not** count on the contribution graph.
 
 ---
 
